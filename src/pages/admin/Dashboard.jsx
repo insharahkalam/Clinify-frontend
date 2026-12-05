@@ -365,7 +365,7 @@ function Hero({ user, now, todayKey, upcoming, selectedDay, onSelectDay, appoint
 
                     <h1 className="mt-4 text-2xl font-bold tracking-tight text-ink sm:text-3xl lg:text-4xl">
                         {now ? greetingFor(now.getHours()) : "Hello"}, {firstName}{" "}
-                        <span className="inline-block origin-[70%_70%] animate-wave">👋</span>
+                        
                     </h1>
                     <p className="mt-2 max-w-md text-sm text-ink-secondary sm:text-base">{summary}</p>
 

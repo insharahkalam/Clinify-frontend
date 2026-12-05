@@ -304,7 +304,7 @@ export default function DoctorDashboard() {
                     </div>
 
                     <h1 className="mt-2 text-2xl font-bold sm:text-3xl">
-                        {greeting()}, Dr. {user.name}{" "}
+                        {greeting()},{user.name}{" "}
                     </h1>
                     <p className="mt-2 max-w-xl text-sm text-white/90">
                         {queue.length > 0
