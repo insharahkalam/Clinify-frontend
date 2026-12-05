@@ -399,7 +399,7 @@ export default function AdminDashboard() {
                     </div>
 
                     <h1 className="mt-2 text-2xl font-bold sm:text-3xl">
-                        {greeting()}, {(user?.name || "Admin").split(" ")[0]} <span className="animate-wave inline-block origin-[70%_70%]">👋</span>
+                        {greeting()}, {(user?.name || "Admin").split(" ")[0]}
                     </h1>
                     <p className="mt-2 max-w-xl text-sm text-white/90">
                         {[
