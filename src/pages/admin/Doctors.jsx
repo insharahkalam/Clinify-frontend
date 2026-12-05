@@ -6,7 +6,7 @@ export default function Doctors() {
         <StaffManager
             role="doctor"
             title="Doctors"
-            subtitle="doctors clinic mein hain"
+            subtitle="doctors in the clinic"
             noun="Doctor"
             addLabel="Add doctor"
             icon={Stethoscope}

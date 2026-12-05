@@ -6,7 +6,7 @@ export default function Staff() {
         <StaffManager
             role="receptionist"
             title="Reception staff"
-            subtitle="receptionists clinic mein hain"
+            subtitle="receptionists in the clinic"
             noun="Receptionist"
             addLabel="Add receptionist"
             icon={Users}
